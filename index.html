@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>ResumePro - Build Your Professional CV</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link href="global.css" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed": "#00174b",
+            "on-error-container": "#93000a",
+            "on-error": "#ffffff",
+            "on-primary-fixed-variant": "#003ea8",
+            "inverse-surface": "#263143",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-container": "#6b6e70",
+            "surface-dim": "#cfdaf2",
+            "on-secondary-fixed-variant": "#38485d",
+            "on-tertiary-fixed-variant": "#444749",
+            "secondary-container": "#d0e1fb",
+            "on-surface-variant": "#434655",
+            "outline": "#737686",
+            "outline-variant": "#c3c6d7",
+            "secondary": "#505f76",
+            "on-secondary": "#ffffff",
+            "primary-container": "#2563eb",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#b4c5ff",
+            "surface-tint": "#0053db",
+            "secondary-fixed-dim": "#b7c8e1",
+            "surface-container-low": "#f0f3ff",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#eff1f3",
+            "surface": "#f9f9ff",
+            "surface-bright": "#f9f9ff",
+            "primary-fixed-dim": "#b4c5ff",
+            "on-surface": "#111c2d",
+            "secondary-fixed": "#d3e4fe",
+            "surface-container": "#e7eeff",
+            "on-tertiary-fixed": "#191c1e",
+            "background": "#f9f9ff",
+            "surface-variant": "#d8e3fb",
+            "inverse-on-surface": "#ecf1ff",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#54647a",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#dbe1ff",
+            "on-background": "#111c2d",
+            "surface-container-highest": "#d8e3fb",
+            "on-primary-container": "#eeefff",
+            "tertiary": "#525657",
+            "surface-container-high": "#dee8ff",
+            "on-secondary-fixed": "#0b1c30",
+            "primary": "#004ac6",
+            "tertiary-fixed": "#e0e3e5",
+            "tertiary-fixed-dim": "#c4c7c9"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-desktop": "40px",
+            "base": "8px",
+            "container-max-width": "1200px",
+            "margin-mobile": "16px",
+            "gutter": "24px"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background overflow-x-hidden pt-14 flex flex-col min-h-screen">
+  <!-- TopAppBar -->
+  <header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm h-14">
+    <div class="flex justify-between items-center px-margin-mobile h-full w-full max-w-container-max-width mx-auto">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-primary" data-icon="description">description</span>
+        <span class="text-headline-md font-bold text-primary">ResumePro</span>
+      </div>
+      <div class="hidden md:flex gap-6">
+        <a class="text-primary font-bold py-1 px-3 hover:bg-surface-container-low rounded-lg transition-colors" href="index.html">My Resumes</a>
+        <a class="text-on-surface-variant py-1 px-3 hover:bg-surface-container-low rounded-lg transition-colors" href="templates.html">Templates</a>
+      </div>
+      <button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container-low transition-colors rounded-full active-shrink" data-icon="account_circle">account_circle</button>
+    </div>
+  </header>
+
+  <main class="flex-grow pt-8 pb-24 md:pb-8 max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+    <!-- Hero Section -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center py-12 md:py-24">
+      <div class="md:col-span-6 space-y-6">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-on-background leading-tight max-w-lg">
+          Build your professional CV in minutes.
+        </h1>
+        <p class="text-lg text-on-surface-variant max-w-md">
+          Stand out to employers with a polished, modern resume designed to land you the interview. Our expert tool handles the layout while you focus on your career.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-4">
+          <a href="templates.html" class="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-center shadow-sm hover:opacity-90 active-shrink transition-all block">
+            Get Started
+          </a>
+          <a href="templates.html" class="border border-outline text-on-surface-variant px-6 py-3 rounded-lg font-bold text-center hover:bg-surface-container-low active-shrink transition-all block">
+            View Templates
+          </a>
+        </div>
+      </div>
+      <div class="md:col-span-6 relative flex justify-center items-center mt-12 md:mt-0">
+        <!-- Background Decorative Element -->
+        <div class="absolute -z-10 w-64 h-64 bg-primary-fixed-dim/30 blur-3xl rounded-full"></div>
+        <!-- Resume Preview Card -->
+        <div class="bg-surface-container-lowest p-6 rounded-lg shadow-xl border border-outline-variant max-w-sm rotate-2 hover:rotate-0 transition-transform duration-500">
+          <div class="aspect-[1/1.4] w-64 bg-cover bg-center rounded-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC-9EnRER2Wka0HF-E3z2OD3yUfqQwm_Ct2xZoeX557mPD2OvzkW-cri4hdMOG4_9_gVRMavS3tKxJN1dBzfwbA4gutIATbskKo-EXC1ZaEu0CHNekZwDmFEfuBKS1NidxAcp7FOzCQFBDyFgZsWTwGVg8yc4G3U0-dhoB6pzgAKKyGfiJmQkImRi_LBOdkpzTaQAeWUzGbH7PDc_yisiui7SM4evToQlNILC4p6XTNCk3eygbYR8vcng')"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Value Prop / How it Works Section -->
+    <section class="py-16 md:py-24 border-t border-outline-variant">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-on-background">How it works</h2>
+        <p class="text-lg text-on-surface-variant mt-2">Landing your dream job is as easy as 1-2-3.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        <!-- Step 1 -->
+        <div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant flex flex-col items-center text-center group hover:bg-surface-container transition-colors">
+          <div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-4xl" data-icon="dashboard_customize">dashboard_customize</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3">1. Choose Template</h3>
+          <p class="text-sm text-on-surface-variant">Select from a curated collection of ATS-friendly designs tailored for any industry.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant flex flex-col items-center text-center group hover:bg-surface-container transition-colors">
+          <div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-4xl" data-icon="edit_note">edit_note</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3">2. Fill Details</h3>
+          <p class="text-sm text-on-surface-variant">Input your experience and skills with our guided editor. We handle all the formatting.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant flex flex-col items-center text-center group hover:bg-surface-container transition-colors">
+          <div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-4xl" data-icon="download">download</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3">3. Download PDF</h3>
+          <p class="text-sm text-on-surface-variant">Export your polished resume as a high-quality PDF, ready to impress recruiters instantly.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Section / Illustrative Display -->
+    <section class="py-16 md:py-24 border-t border-outline-variant grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+      <div class="order-2 md:order-1">
+        <div class="grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <div class="h-48 bg-surface-variant rounded-xl flex items-center justify-center overflow-hidden">
+              <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHmX_87HLhNQv1piB63T4wgxXV9c1VCWuwKw2nmp6uYyGu5oYirIeyKDxJO8k8y7e2ei3JOOq2WHhufI8La0014Y2t42UJGH7DRhgIaTp5SMJp5dXFZR2-ZClhv7YrUnbEThhdTtraUnAAasq2Y0h-99Ecu3NOyhaNxM9wEkDxwM0Wee0xDL_WPscC3YbrSmjl-YpDV1Ty4w2DqzkEl84dNmFxVEzOH0PjnX8dQ0c2p_ZfcS3vvppoEw')"></div>
+            </div>
+            <div class="bg-secondary-container p-6 rounded-xl text-center">
+              <span class="text-3xl font-extrabold text-on-secondary-container">98%</span>
+              <p class="text-xs text-on-secondary-container">Recruiter approval rate</p>
+            </div>
+          </div>
+          <div class="pt-8">
+            <div class="h-64 bg-primary-container rounded-xl flex items-center justify-center text-on-primary p-6 text-center">
+              <p class="text-xl italic font-semibold">"The simplest way to upgrade your career profile."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="order-1 md:order-2 space-y-6">
+        <h2 class="text-3xl font-bold text-on-background">Designed for Success</h2>
+        <p class="text-lg text-on-surface-variant">
+          Our platform is more than just a builder. We provide real-time suggestions and layout optimization to ensure your resume stands out.
+        </p>
+        <ul class="space-y-3">
+          <li class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+            <span class="text-sm font-medium">ATS-Optimized Formatting</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+            <span class="text-sm font-medium">Professional Font Selection</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+            <span class="text-sm font-medium">One-Click PDF Export</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- BottomNavBar (Mobile Only) -->
+  <nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center py-2 px-margin-mobile bg-surface shadow-[0_-2px_10px_rgba(0,0,0,0.05)] z-50 rounded-t-xl">
+    <a class="flex flex-col items-center justify-center text-primary font-bold active-shrink" href="index.html">
+      <span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+      <span class="text-[10px] uppercase font-bold tracking-wider">My Resumes</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-on-surface-variant active-shrink" href="templates.html">
+      <span class="material-symbols-outlined" data-icon="dashboard_customize">dashboard_customize</span>
+      <span class="text-[10px] uppercase font-bold tracking-wider">Templates</span>
+    </a>
+  </nav>
+
+  <script>
+    // Micro-interactions
+    document.querySelectorAll('button, a').forEach(el => {
+      el.addEventListener('mousedown', () => {
+        el.style.transform = 'scale(0.96)';
+      });
+      el.addEventListener('mouseup', () => {
+        el.style.transform = '';
+      });
+      el.addEventListener('mouseleave', () => {
+        el.style.transform = '';
+      });
+    });
+  </script>
+</body>
+</html>

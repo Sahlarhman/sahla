@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>ResumePro - Choose a Template</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link href="global.css" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed": "#00174b",
+            "on-error-container": "#93000a",
+            "on-error": "#ffffff",
+            "on-primary-fixed-variant": "#003ea8",
+            "inverse-surface": "#263143",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-container": "#6b6e70",
+            "surface-dim": "#cfdaf2",
+            "on-secondary-fixed-variant": "#38485d",
+            "on-tertiary-fixed-variant": "#444749",
+            "secondary-container": "#d0e1fb",
+            "on-surface-variant": "#434655",
+            "outline": "#737686",
+            "outline-variant": "#c3c6d7",
+            "secondary": "#505f76",
+            "on-secondary": "#ffffff",
+            "primary-container": "#2563eb",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#b4c5ff",
+            "surface-tint": "#0053db",
+            "secondary-fixed-dim": "#b7c8e1",
+            "surface-container-low": "#f0f3ff",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#eff1f3",
+            "surface": "#f9f9ff",
+            "surface-bright": "#f9f9ff",
+            "primary-fixed-dim": "#b4c5ff",
+            "on-surface": "#111c2d",
+            "secondary-fixed": "#d3e4fe",
+            "surface-container": "#e7eeff",
+            "on-tertiary-fixed": "#191c1e",
+            "background": "#f9f9ff",
+            "surface-variant": "#d8e3fb",
+            "inverse-on-surface": "#ecf1ff",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#54647a",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#dbe1ff",
+            "on-background": "#111c2d",
+            "surface-container-highest": "#d8e3fb",
+            "on-primary-container": "#eeefff",
+            "tertiary": "#525657",
+            "surface-container-high": "#dee8ff",
+            "on-secondary-fixed": "#0b1c30",
+            "primary": "#004ac6",
+            "tertiary-fixed": "#e0e3e5",
+            "tertiary-fixed-dim": "#c4c7c9"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-desktop": "40px",
+            "base": "8px",
+            "container-max-width": "1200px",
+            "margin-mobile": "16px",
+            "gutter": "24px"
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .template-card:hover .template-overlay {
+      opacity: 1;
+    }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-24 md:pb-0 pt-14 flex flex-col">
+  <!-- TopAppBar -->
+  <header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm h-14">
+    <div class="flex justify-between items-center px-margin-mobile h-full w-full max-w-container-max-width mx-auto">
+      <div class="flex items-center gap-3">
+        <span class="material-symbols-outlined text-primary" data-icon="description">description</span>
+        <span class="text-headline-md font-bold text-primary">ResumePro</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <nav class="hidden md:flex items-center gap-6 mr-6">
+          <a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="index.html">My Resumes</a>
+          <a class="text-primary font-bold transition-colors" href="templates.html">Templates</a>
+        </nav>
+        <button class="hover:bg-surface-container-low p-2 rounded-full transition-colors active-shrink">
+          <span class="material-symbols-outlined text-primary" data-icon="account_circle">account_circle</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-8 w-full">
+    <!-- Header & Search Section -->
+    <div class="mb-10 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <h1 class="text-3xl font-bold text-on-surface mb-2">Choose your template</h1>
+          <p class="text-base text-on-surface-variant max-w-xl">
+            Select a professionally designed layout that fits your industry and personality. Each template is ATS-optimized.
+          </p>
+        </div>
+        <div class="relative w-full md:w-80 group">
+          <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+          <input id="search-input" class="w-full pl-10 pr-4 py-2.5 bg-surface border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all text-sm" placeholder="Search templates..." type="text"/>
+        </div>
+      </div>
+      <!-- Filters -->
+      <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-2" id="filter-buttons">
+        <button class="filter-btn px-5 py-2 bg-primary text-on-primary rounded-full text-xs font-bold tracking-wider uppercase transition-all active-shrink" data-category="all">All</button>
+        <button class="filter-btn px-5 py-2 bg-surface-container border border-outline-variant text-on-surface-variant rounded-full text-xs font-bold tracking-wider uppercase hover:bg-surface-container-high transition-all active-shrink" data-category="modern">Modern</button>
+        <button class="filter-btn px-5 py-2 bg-surface-container border border-outline-variant text-on-surface-variant rounded-full text-xs font-bold tracking-wider uppercase hover:bg-surface-container-high transition-all active-shrink" data-category="professional">Professional</button>
+        <button class="filter-btn px-5 py-2 bg-surface-container border border-outline-variant text-on-surface-variant rounded-full text-xs font-bold tracking-wider uppercase hover:bg-surface-container-high transition-all active-shrink" data-category="creative">Creative</button>
+        <button class="filter-btn px-5 py-2 bg-surface-container border border-outline-variant text-on-surface-variant rounded-full text-xs font-bold tracking-wider uppercase hover:bg-surface-container-high transition-all active-shrink" data-category="minimal">Minimal</button>
+      </div>
+    </div>
+
+    <!-- Template Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter" id="template-grid">
+      <!-- Template Item 1: Modern -->
+      <div class="template-card group cursor-pointer" data-template-id="modern" data-categories="modern">
+        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-white border border-outline-variant shadow-sm transition-all duration-300 group-hover:shadow-lg group-hover:-translate-y-1">
+          <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2WGh27PWDzgITci0vMCvaRoIksCdSme3EAiNJmWOcDjjIcjjihrlPLT0mU80MKkCuPH7D-HID46cz2oAQATwEEDLjFPJm3KfpTcGmASpLQ-9dL8LQNd7m5_D9rwSrtfXtlCQLz-1Cxr0oh0N2rWwkmHo6zuua_vIAqYCxAcG-3ctQd821Hc1QkIS_SfbDeSCv146lif4gcCBKfM6MLaJxZhI9W21J_7b1Y5r6k7JdZClV02KvVHfcIw')"></div>
+          <div class="template-overlay opacity-0 absolute inset-0 bg-primary/40 flex items-center justify-center transition-opacity duration-300 backdrop-blur-[2px]">
+            <button class="select-btn bg-white text-primary px-6 py-2.5 rounded-lg font-bold shadow-xl active-shrink transition-transform">Use Template</button>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-between items-center">
+          <div>
+            <h3 class="font-bold text-on-surface">Modern</h3>
+            <p class="text-xs text-on-surface-variant">Tech & Startups</p>
+          </div>
+          <span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="star">star</span>
+        </div>
+      </div>
+
+      <!-- Template Item 2: Professional -->
+      <div class="template-card group cursor-pointer" data-template-id="professional" data-categories="professional">
+        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-white border border-outline-variant shadow-sm transition-all duration-300 group-hover:shadow-lg group-hover:-translate-y-1">
+          <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfuPJWfJFSXLqmOSr6FotWlMrRIyr4DTfAJo1E4Uos3A425BhyDKm6lEAOzkt_EOdjtQ0mwzse3RW90SpgclOXVGTkH6XZ49PpEUf8u0ikUFAHEysnoL-4g2OhVyc902cWvz446jykgp-zSbXfNZ-g90IBomfWrQGnA1o_1xlgpNIEEShA0uR9J17YPTyKv-fPrBg1jmQqC22vo80xJWe5qjPkVNXBV70BAz1nUKZMOMFB98IgaIeGNg')"></div>
+          <div class="template-overlay opacity-0 absolute inset-0 bg-primary/40 flex items-center justify-center transition-opacity duration-300 backdrop-blur-[2px]">
+            <button class="select-btn bg-white text-primary px-6 py-2.5 rounded-lg font-bold shadow-xl active-shrink transition-transform">Use Template</button>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-between items-center">
+          <div>
+            <h3 class="font-bold text-on-surface">Professional</h3>
+            <p class="text-xs text-on-surface-variant">Corporate & Legal</p>
+          </div>
+          <span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="star">star</span>
+        </div>
+      </div>
+
+      <!-- Template Item 3: Creative -->
+      <div class="template-card group cursor-pointer" data-template-id="creative" data-categories="creative">
+        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-white border border-outline-variant shadow-sm transition-all duration-300 group-hover:shadow-lg group-hover:-translate-y-1">
+          <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD-EMbXOPYg6SLNE-LGDFjcUFNXidz76oOA-NO1jLArO-sVMzBhYEx46fkPC-w1urDHnF6-OlV4Hl1FGSrDfxbSirZHo4U1yCgtFSX9XCylp-csBPFtrVJiytrfGz8N1J2JH9BCgTSgr4EPb2e_w0wmyFZxTJWOP-UdUAnxQWls7PH7n52Xq1yoTcdJT_CE8dcPJ27hhcDPfW2YaFBtyM6FcR1A-cwo_2YblYvL8IqR7niJsEEMHwD-yA')"></div>
+          <div class="template-overlay opacity-0 absolute inset-0 bg-primary/40 flex items-center justify-center transition-opacity duration-300 backdrop-blur-[2px]">
+            <button class="select-btn bg-white text-primary px-6 py-2.5 rounded-lg font-bold shadow-xl active-shrink transition-transform">Use Template</button>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-between items-center">
+          <div>
+            <h3 class="font-bold text-on-surface">Creative</h3>
+            <p class="text-xs text-on-surface-variant">Design & Arts</p>
+          </div>
+          <span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="star">star</span>
+        </div>
+      </div>
+
+      <!-- Template Item 4: Minimal -->
+      <div class="template-card group cursor-pointer" data-template-id="minimal" data-categories="minimal">
+        <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-white border border-outline-variant shadow-sm transition-all duration-300 group-hover:shadow-lg group-hover:-translate-y-1">
+          <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZVlvY0h1lMpRATy1cXDxLg8j11oA3hHhDSW3734E7nj3XhQQrMoCs_yVRQEYr0bsxFbqHGe4ZnQKjnCmclS0_I6lwWqBdbC2AFfR4umyRTXsA40RLJ0L8qogHG9k8KiqlxAZ2jbWfnG3CmFoZdtcF3xmCQ6EFf1x3IuWoiv-nuAADBQ-IQZ6v-Z-wnkmLXly0hhEoHs0oXjJc46J_p46ZlGoYBrAP6U0OP8dR7mIqYQFQkeImjOwdbA')"></div>
+          <div class="template-overlay opacity-0 absolute inset-0 bg-primary/40 flex items-center justify-center transition-opacity duration-300 backdrop-blur-[2px]">
+            <button class="select-btn bg-white text-primary px-6 py-2.5 rounded-lg font-bold shadow-xl active-shrink transition-transform">Use Template</button>
+          </div>
+        </div>
+        <div class="mt-4 flex justify-between items-center">
+          <div>
+            <h3 class="font-bold text-on-surface">Minimal</h3>
+            <p class="text-xs text-on-surface-variant">Academic & Research</p>
+          </div>
+          <span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="star">star</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- BottomNavBar (Mobile Only) -->
+  <nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface shadow-[0_-2px_10px_rgba(0,0,0,0.05)] rounded-t-xl z-50 flex justify-around items-center py-2 px-margin-mobile">
+    <a class="flex flex-col items-center justify-center text-on-surface-variant active-shrink" href="index.html">
+      <span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+      <span class="text-[10px] uppercase font-bold tracking-wider">My Resumes</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-primary font-bold active-shrink" href="templates.html">
+      <span class="material-symbols-outlined" data-icon="dashboard_customize">dashboard_customize</span>
+      <span class="text-[10px] uppercase font-bold tracking-wider">Templates</span>
+    </a>
+  </nav>
+
+  <script>
+    // Selection logic
+    document.querySelectorAll('.template-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const templateId = card.getAttribute('data-template-id');
+        localStorage.setItem('selectedTemplate', templateId);
+        window.location.href = 'editor.html';
+      });
+    });
+
+    // Filtering logic
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.template-card');
+    const searchInput = document.getElementById('search-input');
+
+    function filterTemplates() {
+      const activeFilter = document.querySelector('.filter-btn.bg-primary').getAttribute('data-category');
+      const searchQuery = searchInput.value.toLowerCase().trim();
+
+      cards.forEach(card => {
+        const id = card.getAttribute('data-template-id');
+        const categories = card.getAttribute('data-categories').split(' ');
+        const matchesFilter = activeFilter === 'all' || categories.includes(activeFilter);
+        const matchesSearch = id.includes(searchQuery);
+
+        if (matchesFilter && matchesSearch) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        filterTemplates();
+      });
+    });
+
+    searchInput.addEventListener('input', filterTemplates);
+
+    // Micro-interactions
+    document.querySelectorAll('button, a').forEach(el => {
+      el.addEventListener('mousedown', () => {
+        el.style.transform = 'scale(0.96)';
+      });
+      el.addEventListener('mouseup', () => {
+        el.style.transform = '';
+      });
+      el.addEventListener('mouseleave', () => {
+        el.style.transform = '';
+      });
+    });
+  </script>
+</body>
+</html>

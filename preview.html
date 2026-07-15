@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>ResumePro - Final Preview</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link href="global.css" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-fixed": "#00174b",
+            "on-error-container": "#93000a",
+            "on-error": "#ffffff",
+            "on-primary-fixed-variant": "#003ea8",
+            "inverse-surface": "#263143",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-container": "#6b6e70",
+            "surface-dim": "#cfdaf2",
+            "on-secondary-fixed-variant": "#38485d",
+            "on-tertiary-fixed-variant": "#444749",
+            "secondary-container": "#d0e1fb",
+            "on-surface-variant": "#434655",
+            "outline": "#737686",
+            "outline-variant": "#c3c6d7",
+            "secondary": "#505f76",
+            "on-secondary": "#ffffff",
+            "primary-container": "#2563eb",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#b4c5ff",
+            "surface-tint": "#0053db",
+            "secondary-fixed-dim": "#b7c8e1",
+            "surface-container-low": "#f0f3ff",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#eff1f3",
+            "surface": "#f9f9ff",
+            "surface-bright": "#f9f9ff",
+            "primary-fixed-dim": "#b4c5ff",
+            "on-surface": "#111c2d",
+            "secondary-fixed": "#d3e4fe",
+            "surface-container": "#e7eeff",
+            "on-tertiary-fixed": "#191c1e",
+            "background": "#f9f9ff",
+            "surface-variant": "#d8e3fb",
+            "inverse-on-surface": "#ecf1ff",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#54647a",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#dbe1ff",
+            "on-background": "#111c2d",
+            "surface-container-highest": "#d8e3fb",
+            "on-primary-container": "#eeefff",
+            "tertiary": "#525657",
+            "surface-container-high": "#dee8ff",
+            "on-secondary-fixed": "#0b1c30",
+            "primary": "#004ac6",
+            "tertiary-fixed": "#e0e3e5",
+            "tertiary-fixed-dim": "#c4c7c9"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-desktop": "40px",
+            "base": "8px",
+            "container-max-width": "1200px",
+            "margin-mobile": "16px",
+            "gutter": "24px"
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .resume-page {
+      box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+      aspect-ratio: 1 / 1.414; /* A4 Ratio */
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .resume-page:hover {
+      transform: translateY(-4px);
+      box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pt-14">
+  <!-- TopAppBar -->
+  <header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm h-14">
+    <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-full w-full max-w-container-max-width mx-auto">
+      <div class="flex items-center gap-3">
+        <a href="editor.html" aria-label="Back to Editor" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-low transition-colors active-shrink">
+          <span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary" data-icon="description">description</span>
+          <h1 class="text-headline-md font-bold text-primary">ResumePro</h1>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="editor.html" class="hidden md:flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors font-bold text-xs tracking-wider uppercase text-on-surface-variant">
+          <span class="material-symbols-outlined text-[18px]" data-icon="edit">edit</span>
+          Edit Resume
+        </a>
+        <button class="material-symbols-outlined text-primary cursor-pointer active-shrink" data-icon="account_circle">account_circle</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-grow py-8 px-margin-mobile md:px-margin-desktop">
+    <div class="max-w-[1000px] mx-auto">
+      <!-- Context Header -->
+      <div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-on-surface">Looks Perfect!</h2>
+          <p class="text-base text-on-surface-variant">Review your professional profile before downloading.</p>
+        </div>
+        <div class="flex items-center gap-2 bg-secondary-container/30 px-3 py-1.5 rounded-full border border-secondary-container w-fit">
+          <span class="material-symbols-outlined text-[16px] text-on-secondary-container" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+          <span class="text-xs font-bold tracking-wider uppercase text-on-secondary-container">Ready to export</span>
+        </div>
+      </div>
+
+      <!-- Resume Preview Canvas -->
+      <div class="resume-preview-container relative flex justify-center items-start bg-slate-100 rounded-xl p-6 md:p-12 border border-outline-variant overflow-hidden">
+        <!-- The Actual Resume Page -->
+        <article id="resume-page-container" class="resume-page relative z-10 w-full max-w-[700px] bg-white overflow-hidden">
+          <!-- Rendered template HTML will be placed here by render.js -->
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Floating Action Button Bar -->
+  <div class="fixed bottom-0 left-0 w-full p-margin-mobile md:p-margin-desktop z-50 pointer-events-none">
+    <div class="max-w-[800px] mx-auto flex items-center justify-center gap-4 pointer-events-auto">
+      <!-- Back to Edit Button (Mobile Only) -->
+      <a href="editor.html" aria-label="Edit" class="md:hidden flex items-center justify-center w-14 h-14 rounded-full bg-surface shadow-lg border border-outline-variant active-shrink text-on-surface">
+        <span class="material-symbols-outlined" data-icon="edit">edit</span>
+      </a>
+      <!-- Main CTA: Download -->
+      <button id="download-btn" class="flex items-center gap-3 px-8 py-4 rounded-full bg-primary text-on-primary shadow-[0_8px_30px_rgb(0,74,198,0.3)] hover:bg-primary-container active-shrink transition-all group overflow-hidden relative">
+        <span class="relative z-10 flex items-center gap-3">
+          <span class="material-symbols-outlined text-[24px]" data-icon="download">download</span>
+          <span class="text-sm font-bold tracking-wider uppercase">Download PDF</span>
+        </span>
+        <div class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+      </button>
+      <!-- Share Button -->
+      <button id="share-btn" aria-label="Share" class="flex items-center justify-center w-14 h-14 rounded-full bg-surface shadow-lg border border-outline-variant active-shrink group hover:bg-surface-container-low text-on-surface-variant">
+        <span class="material-symbols-outlined group-hover:rotate-12 transition-transform" data-icon="share">share</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Success Feedback Overlay -->
+  <div class="fixed inset-0 z-[100] bg-on-surface/40 backdrop-blur-sm flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300" id="download-overlay">
+    <div class="bg-surface rounded-2xl p-8 max-w-sm w-full shadow-2xl text-center transform scale-90 transition-transform duration-300" id="success-card">
+      <div class="w-20 h-20 bg-primary-container rounded-full flex items-center justify-center mx-auto mb-6">
+        <span class="material-symbols-outlined text-4xl text-on-primary-container" data-icon="cloud_done">cloud_done</span>
+      </div>
+      <h4 class="text-xl font-bold text-on-surface mb-2">Resume Exported!</h4>
+      <p class="text-xs text-on-surface-variant mb-6">Your professional future just got a lot brighter. Best of luck with your applications!</p>
+      <a href="index.html" class="w-full block py-3 bg-primary text-on-primary rounded-xl font-bold text-xs tracking-wider uppercase hover:bg-primary-container text-center transition-colors">
+        Back to Dashboard
+      </a>
+    </div>
+  </div>
+
+  <script src="render.js"></script>
+  <script>
+    // Load data from localStorage
+    const defaultData = {
+      template: 'modern',
+      personal: {
+        name: 'Alexander Rivers',
+        title: 'Senior Product Designer',
+        email: 'alexander.rivers@email.com',
+        phone: '+1 (555) 123-4567',
+        location: 'San Francisco, CA',
+        summary: 'Innovative Product Designer with over 8 years of experience leading cross-functional teams to build award-winning digital experiences. Expert in user-centered design principles, rapid prototyping, and developing scalable design systems for enterprise-level SaaS applications.'
+      },
+      experience: [
+        {
+          role: 'Lead Product Designer',
+          company: 'TechFlow Solutions',
+          dates: '2020 — Present',
+          desc: 'Headed the redesign of the core dashboard, resulting in a 35% increase in user engagement.\nSpearheaded the creation of "Pulse," a company-wide design system used by 40+ engineers.'
+        },
+        {
+          role: 'Senior UX Designer',
+          company: 'Nexus Creative Agency',
+          dates: '2017 — 2020',
+          desc: 'Delivered high-fidelity prototypes for Fortune 500 clients in the fintech sector.\nReduced project delivery time by 20% through workflow automation.'
+        }
+      ],
+      education: [
+        {
+          degree: 'B.S. in Interaction Design',
+          school: 'University of California, Berkeley',
+          dates: '2013 — 2017',
+          desc: 'Graduated with honors. Specialized in human-computer interaction.'
+        }
+      ],
+      skills: ['Product Strategy', 'Design Systems', 'Figma', 'React/Tailwind', 'User Research']
+    };
+
+    const resumeData = JSON.parse(localStorage.getItem('resumeData')) || defaultData;
+    const selectedTemplate = localStorage.getItem('selectedTemplate') || resumeData.template || 'modern';
+
+    // Render Resume
+    const container = document.getElementById('resume-page-container');
+    container.innerHTML = renderResume(resumeData, selectedTemplate);
+
+    // Download Button Trigger
+    document.getElementById('download-btn').addEventListener('click', function() {
+      // Trigger print dialog
+      window.print();
+
+      // Show success modal
+      setTimeout(() => {
+        const overlay = document.getElementById('download-overlay');
+        const card = document.getElementById('success-card');
+        
+        overlay.classList.remove('opacity-0', 'pointer-events-none');
+        overlay.classList.add('opacity-100');
+        card.classList.remove('scale-90');
+        card.classList.add('scale-100');
+      }, 1000);
+    });
+
+    // Share Button Trigger
+    document.getElementById('share-btn').addEventListener('click', function() {
+      // Copy current URL as a mock sharing link
+      navigator.clipboard.writeText(window.location.href);
+      alert("Sharing link copied to clipboard!");
+    });
+
+    // Parallax effect on resume on mouse move
+    const canvas = document.querySelector('.resume-preview-container');
+    const resume = document.querySelector('.resume-page');
+
+    canvas.addEventListener('mousemove', (e) => {
+      const { width, height } = canvas.getBoundingClientRect();
+      const centerX = width / 2;
+      const centerY = height / 2;
+      const moveX = (e.clientX - centerX) / 60;
+      const moveY = (e.clientY - centerY) / 60;
+
+      resume.style.transform = `translate(${moveX}px, ${moveY}px) rotateY(${moveX/2.5}deg) rotateX(${-moveY/2.5}deg)`;
+    });
+
+    canvas.addEventListener('mouseleave', () => {
+      resume.style.transform = `translate(0, 0) rotateY(0) rotateX(0)`;
+    });
+
+    // Micro-interactions
+    document.querySelectorAll('button, a').forEach(el => {
+      el.addEventListener('mousedown', () => {
+        el.style.transform = 'scale(0.96)';
+      });
+      el.addEventListener('mouseup', () => {
+        el.style.transform = '';
+      });
+      el.addEventListener('mouseleave', () => {
+        el.style.transform = '';
+      });
+    });
+  </script>
+</body>
+</html>
